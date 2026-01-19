@@ -48,6 +48,7 @@ def dungeon():
    elif player == "fight":
        print ("How Dare!!! Let's Fight\n")
        return guard_fight()
+       
 #Fight with guard
 def guard_fight():
    option = ["sword", "bow", "shield"]
