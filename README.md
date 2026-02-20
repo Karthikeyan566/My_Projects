@@ -7,11 +7,13 @@ LinkedIn - www.linkedin.com/in/karthikeyan-p-22b0a3147
 
 WHAT'S IN HERE
   Practical Codes focuses on logic, data & efficiency
+
     game.py - logic based interactive game 
     password_generator.py - Strong password generator
     coinspin.py - Coin flipper
     recommend.py -  a basic recommendation engine algorithm
     match.py - Lookup tool
+    atm.py - Banking ATM transaction Simulator
 
 TECH STACKS
   Language: Python
