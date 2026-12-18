@@ -14,6 +14,7 @@ WHAT'S IN HERE
     recommend.py -  a basic recommendation engine algorithm
     match.py - Lookup tool
     atm.py - Banking ATM transaction Simulator
+    multi1.py - Multiplication Table generator with Start & End Value
 
 TECH STACKS
   Language: Python
